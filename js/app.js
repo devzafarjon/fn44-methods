@@ -157,7 +157,7 @@
 // function increaseAge(obj) {
 //   let entries = Object.entries(obj)
 //   while (entries.length) {
-//     console.log((let[(key, value)] = entries.pop()))
+//     let[(key, value)] = entries.pop()
 //     if (key === "age") {
 //       obj[key] = value + 1
 //     }
