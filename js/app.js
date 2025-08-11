@@ -154,18 +154,18 @@
 
 // 17-masala
 
-function increaseAge(obj) {
-  let entries = Object.entries(obj)
-  while (entries.length) {
-    console.log((let[(key, value)] = entries.pop()))
-    if (key === "age") {
-      obj[key] = value + 1
-    }
-  }
-  return obj
-}
+// function increaseAge(obj) {
+//   let entries = Object.entries(obj)
+//   while (entries.length) {
+//     console.log((let[(key, value)] = entries.pop()))
+//     if (key === "age") {
+//       obj[key] = value + 1
+//     }
+//   }
+//   return obj
+// }
 
-console.log(increaseAge({ name: "Ali", age: 30, address: "Namangan" }))
+// console.log(increaseAge({ name: "Ali", age: 30, address: "Namangan" }))
 
 // 18-masala
 
