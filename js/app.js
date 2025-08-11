@@ -152,7 +152,20 @@
 
 // console.log(lastThree("Hello World!"))
 
-// 17-masala---------------------------
+// 17-masala
+
+function increaseAge(obj) {
+  let entries = Object.entries(obj)
+  while (entries.length) {
+    let [key, value] = entries.pop()
+    if (key === "age") {
+      obj[key] = value + 1
+    }
+  }
+  return obj
+}
+
+console.log(increaseAge({ name: "Ali", age: 30, address: "Namangan" }))
 
 // 18-masala
 
